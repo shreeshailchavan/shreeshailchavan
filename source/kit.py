@@ -4,6 +4,14 @@ from fontTools.ttLib import TTFont
 HERE = os.path.dirname(os.path.abspath(__file__))
 BG="#141013"; SURF="#1b1518"; SURF2="#241b1f"; CELL="#261c20"; BD="#3a2a30"; FG="#f8eef0"; TXT="#e2d6d9"; MUT="#ab9ca1"; DIM="#6b5a60"
 PEACH="#e2717f"; ORANGE="#c41e3a"; RUST="#6e0f22"; YEL="#e23a50"  # crimson theme
+THEMES = {
+ "red":      dict(BG="#ffffff",SURF="#f7f7f8",SURF2="#efeff1",CELL="#f1f1f3",BD="#dedee4",FG="#111114",TXT="#2b2b31",MUT="#5f6068",DIM="#9a9ba3",PEACH="#e6002d",ORANGE="#b80024",RUST="#ffd9df",YEL="#ff4d6a"),
+ "midnight": dict(BG="#0b1020",SURF="#111833",SURF2="#172042",CELL="#18224a",BD="#26305a",FG="#eef2ff",TXT="#d3dbf5",MUT="#94a0c8",DIM="#5b668f",PEACH="#5eead4",ORANGE="#3b82f6",RUST="#1e3a8a",YEL="#38bdf8"),
+ "mono":     dict(BG="#0a0a0a",SURF="#121212",SURF2="#1a1a1a",CELL="#1c1c1c",BD="#2c2c2c",FG="#fafafa",TXT="#e5e5e5",MUT="#a3a3a3",DIM="#6b6b6b",PEACH="#4ade80",ORANGE="#22c55e",RUST="#14532d",YEL="#86efac"),
+ "sand":     dict(BG="#f6f1e7",SURF="#efe7d8",SURF2="#e7dcc8",CELL="#eadfcb",BD="#d6c7ad",FG="#2a2a1f",TXT="#3b3a2c",MUT="#6b6a55",DIM="#9c9880",PEACH="#5f7232",ORANGE="#4a5a24",RUST="#d9cfb0",YEL="#8a9a4b"),
+}
+_t = THEMES.get(os.environ.get("THEME", "mono"))
+if _t: globals().update(_t)
 FONTS = {("Bricolage",800):"bricolage-grotesque-latin-800-normal.woff2",("Bricolage",700):"bricolage-grotesque-latin-700-normal.woff2",
          ("Instrument",400):"instrument-sans-latin-400-normal.woff2",("Instrument",500):"instrument-sans-latin-500-normal.woff2",
          ("Instrument",600):"instrument-sans-latin-600-normal.woff2"}

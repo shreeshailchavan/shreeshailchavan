@@ -1,6 +1,6 @@
 <img src="assets/bar.svg" width="100%" alt="Status bar: about, stack, work, projects, contact. Open to internships. Pune, India."/>
 
-<img src="assets/hero.svg" width="100%" alt="neofetch: Shreeshail Chavan, backend and LLM systems engineer. Focus: scalable APIs, distributed systems, LLM infrastructure. Python, Go, TypeScript, SQL. PICT Pune, B.E. E&TC 2027. Shipped at 3 startups, 110+ endpoints led, 50-70% faster APIs. Open to internships and 2027 graduate roles."/>
+<img src="assets/hero.svg" width="100%" alt="neofetch: Shreeshail Chavan, backend and full-stack engineer, CTO at BioFly. Focus: payment-safe backends, multi-tenant SaaS, LLM systems. TypeScript, Python, PHP, SQL. PICT Pune, B.E. E&TC 2027. CTO at BioFly, Tech Lead at NO TRACE (NixOut). Open to internships and 2027 graduate roles."/>
 
 <div align="center">
 <br/>
@@ -14,13 +14,13 @@
 
 <img src="assets/h-stack.svg" width="100%" alt="2. Stack"/>
 
-<img src="assets/stack.svg" width="100%" alt="Languages: Python, TypeScript, JavaScript, Go, C++, SQL, PHP. Backend: FastAPI, NestJS, Node.js, Express, Flask, .NET Core. Frontend: Next.js, React, Angular. AI/LLM: Ollama, OpenAI API, Gemini, Groq, Qdrant, FAISS, QLoRA, GRPO, ONNX. Data: PostgreSQL, Redis, BullMQ, MongoDB, MySQL, SQLite. Infra: AWS, Docker, Kubernetes, Linux. AI tooling: Claude Code, Antigravity, MCP. Fundamentals: system design, DSA."/>
+<img src="assets/stack.svg" width="100%" alt="Languages: TypeScript, JavaScript, Python, PHP, SQL, C++. Backend: NestJS, Node.js, .NET Web API, FastAPI, REST and webhooks, BullMQ and outbox. Frontend: React 19, Next.js, TanStack Start, Angular. Data: PostgreSQL with RLS, MySQL, MongoDB, Redis. Payments and auth: Stripe, Cashfree, Clerk, OAuth 2.0. Cloud: AWS EC2 and Amplify, Docker Compose, Caddy, GitHub Actions, Linux. AI: Gemini, vLLM, LLM routing and evals, Claude Code, MCP. Practices: idempotency, concurrency control, Playwright and Vitest, post-mortems, DSA."/>
 
 <br/><br/>
 
 <img src="assets/h-work.svg" width="100%" alt="3. Work"/>
 
-<img src="assets/work.svg" width="100%" alt="NixOut, Software Engineer Intern 2026; PICT Pune B.E. 2024-2027; iGAP Technologies, Full-Stack Engineer and Team Lead; Government Polytechnic Kolhapur, Project Developer; Diploma in IT 2021-2024."/>
+<img src="assets/work.svg" width="100%" alt="BioFly, CTO and Co-founder, Aug 2026 to now; NO TRACE (NixOut), Tech Lead, Aug 2026 to now; Kreated.store, Founding Engineer Intern 2026; NixOut, Software Engineer Intern 2026; PICT Pune B.E. 2024-2027; iGAP Technologies, Full-Stack Engineer and Team Lead; Government Polytechnic Kolhapur, Project Developer; Diploma in IT 2021-2024."/>
 
 <img src="assets/contributions.svg" width="100%" alt="GitHub contributions in the last year, refreshed daily"/>
 
@@ -28,11 +28,11 @@
 
 <img src="assets/h-projects.svg" width="100%" alt="4. Projects"/>
 
-<a href="https://github.com/shreeshailchavan/routemem"><img src="assets/p-routemem.svg" width="100%" alt="RouteMem: OpenAI-compatible LLM gateway. 80% cheaper than all-GPT-4o, 94.2% routing accuracy."/></a>
+<a href="https://shreeshailchavan.github.io/routemem/"><img src="assets/p-routemem.svg" width="100%" alt="RouteMem: OpenAI-compatible LLM gateway. Agreement cascade answers 84% of checkable questions on a local GPU at 89.6% accuracy vs 90.1% for the cloud model; vLLM 2.6x Ollama throughput."/></a>
 
-<a href="https://github.com/shreeshailchavan/nailstore"><img src="assets/p-nailstore.svg" width="100%" alt="NailStore: multi-tenant storefronts with Postgres row-level security and a transactional outbox."/></a>
+<a href="https://65-2-24-64.sslip.io/"><img src="assets/p-nailstore.svg" width="100%" alt="BioFly: multi-tenant storefronts for nail artists with Postgres row-level security, idempotent payment webhooks and a lean AWS deployment. Live, pre-launch."/></a>
 
-<a href="https://github.com/shreeshailchavan/nailstore-events-worker"><img src="assets/p-worker.svg" width="100%" alt="Events worker: Go service on Kubernetes, in progress."/></a>
+<a href="https://www.notrace.earth"><img src="assets/p-worker.svg" width="100%" alt="NO TRACE: UK e-commerce store built end to end with live Stripe payments; canonical tags on 23 of 23 pages; mobile pages 41-60% lighter."/></a>
 
 <br/><br/>
 

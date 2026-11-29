@@ -22,16 +22,16 @@ cal = data["data"]["user"]["contributionsCollection"]["contributionCalendar"]
 # reuse the embedded fonts from the existing file
 style = re.search(r"<style>.*?</style>", open(OUT).read(), re.S).group(0)
 
-COL = {"NONE": "#211a1d", "FIRST_QUARTILE": "#a8142f", "SECOND_QUARTILE": "#d11c3d",
-       "THIRD_QUARTILE": "#f2334c", "FOURTH_QUARTILE": "#ff6b7d"}
-FG, MUTED = "#f8eef0", "#ab9ca1"
+COL = {"NONE": "#1c1c1c", "FIRST_QUARTILE": "#14532d", "SECOND_QUARTILE": "#15803d",
+       "THIRD_QUARTILE": "#22c55e", "FOURTH_QUARTILE": "#4ade80"}
+FG, MUTED = "#fafafa", "#a3a3a3"
 X0, Y0, STEP, CELL = 64.0, 98.0, 17.2, 14.2
 H = 42.5 + 233.45283018867923
 LY = 248.45283018867923
 
 o = [f'<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="276" viewBox="0 0 1000 276">', style,
      f'<text x="2" y="26" font-size="20" font-weight="500" fill="{FG}">{cal["totalContributions"]} contributions in the last year</text>',
-     f'<rect x=".5" y="42.5" width="999" height="233.45283018867923" rx="10" fill="#141013" stroke="#3a2a30"/>']
+     f'<rect x=".5" y="42.5" width="999" height="233.45283018867923" rx="10" fill="#0a0a0a" stroke="#2c2c2c"/>']
 last_month = None
 for i, w in enumerate(cal["weeks"]):
     x = X0 + i * STEP

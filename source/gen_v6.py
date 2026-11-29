@@ -2,7 +2,7 @@
 import os, random, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from kit import *
-OUT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "assets")
+OUT = os.environ.get("OUT_DIR") or os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "assets")
 W = 1000
 def save(name, s): open(os.path.join(OUT, name), "w").write(s)
 def fits(t, size, maxw, fam="Instrument", wt=400):
@@ -78,11 +78,11 @@ nt = enter + 0.15; NY = PY + 46
 nw = tw("shreeshail", 38, "Bricolage", 800, -1)
 b += g_at(nt, text(X, NY, "shreeshail", 38, PEACH, 800, "Bricolage", ls=-1) + text(X+nw+2, NY, "@arch", 38, DIM, 800, "Bricolage", ls=-1))
 b += g_at(nt + 0.12, f'<path d="M{X} {NY+18}H{W-48}" stroke="{BD}"/>')
-info = [("role", "Backend & LLM systems engineer"),
-        ("focus", "Scalable APIs · distributed systems · LLM infrastructure"),
-        ("langs", "Python · Go · TypeScript · SQL"),
+info = [("role", "Backend & full-stack engineer · CTO, BioFly"),
+        ("focus", "Payment-safe backends · multi-tenant SaaS · LLMs"),
+        ("langs", "TypeScript · Python · PHP · SQL"),
         ("edu", "PICT Pune, B.E. E&TC 2027 · CGPA 8.57"),
-        ("shipped", "3 startups · 110+ endpoints led · 50–70% faster APIs"),
+        ("now", "CTO @ BioFly · Tech Lead @ NO TRACE (NixOut)"),
         ("status", "Open to internships + 2027 graduate roles")]
 lt = nt + 0.25
 for i, (k, v) in enumerate(info):
@@ -114,14 +114,14 @@ header("h-contact.svg", 5, "Contact", "the fastest ways to reach me")
 
 # ---------- 4. stack: tiled windows ----------
 groups = [
- ("languages", [("python","Python"),("typescript","TypeScript"),("javascript","JavaScript"),("go","Go"),("cplusplus","C++"),("sql","SQL"),("php","PHP")]),
- ("backend", [("fastapi","FastAPI"),("nestjs","NestJS"),("nodedotjs","Node.js"),("express","Express"),("flask","Flask"),("dotnet",".NET Core"),("api","REST · OpenAPI · SSE")]),
- ("frontend", [("nextdotjs","Next.js"),("react","React"),("angular","Angular"),("turborepo","Turborepo"),("vercel","Vercel"),("zod","zod"),("clerk","Clerk")]),
- ("ai / llm", [("ollama","Ollama"),("openai","OpenAI API"),("googlegemini","Gemini"),("bolt","Groq"),("vector","Qdrant · FAISS"),("tune","QLoRA · GRPO"),("onnx","ONNX")]),
- ("data", [("postgresql","PostgreSQL"),("redis","Redis"),("queue","BullMQ"),("mongodb","MongoDB"),("mysql","MySQL"),("sqlite","SQLite")]),
- ("infra", [("amazonwebservices","AWS"),("docker","Docker"),("kubernetes","Kubernetes"),("linux","Linux"),("cloud","LocalStack"),("github","Git · GitHub")]),
- ("ai tooling", [("claude","Claude Code"),("orbit","Antigravity"),("plug","MCP servers"),("play","Playwright MCP"),("check","Spec-driven dev")]),
- ("fundamentals", [("nodes","System design"),("tree","DSA"),("cube","OOP · DBMS"),("term","Operating systems"),("globe","Networks"),("shield","OAuth 2.0 · RBAC")]),
+ ("languages", [("typescript","TypeScript"),("javascript","JavaScript"),("python","Python"),("php","PHP"),("sql","SQL"),("cplusplus","C++")]),
+ ("backend", [("nestjs","NestJS"),("nodedotjs","Node.js"),("dotnet",".NET Web API"),("fastapi","FastAPI"),("api","REST · webhooks"),("queue","BullMQ · outbox")]),
+ ("frontend", [("react","React 19"),("nextdotjs","Next.js"),("api","TanStack Start"),("angular","Angular"),("check","Accessibility · CWV")]),
+ ("data", [("postgresql","PostgreSQL · RLS"),("mysql","MySQL"),("mongodb","MongoDB"),("redis","Redis")]),
+ ("payments + auth", [("shield","Stripe"),("shield","Cashfree"),("clerk","Clerk"),("shield","OAuth 2.0")]),
+ ("cloud + devops", [("amazonwebservices","AWS EC2 · Amplify"),("docker","Docker Compose"),("cloud","Caddy · S3 · CloudFront"),("github","GitHub Actions CI"),("linux","Linux")]),
+ ("ai", [("googlegemini","Gemini API"),("ollama","vLLM · Ollama"),("vector","LLM routing · evals"),("claude","Claude Code"),("plug","MCP")]),
+ ("practices", [("check","Idempotency"),("nodes","Concurrency control"),("play","Playwright · Vitest"),("term","Post-mortems"),("tree","DSA · 900+ problems")]),
 ]
 cols, gap = 4, 14; ww = (W - gap*(cols-1)) / cols; rh = 32; wh = 36 + 20 + 7*rh + 10
 b = ""
@@ -136,10 +136,13 @@ save("stack.svg", svg(W, 2*wh+gap, b, bg=False))
 
 # ---------- 5. work: git log --graph ----------
 ents = [  # lane 0 = work, lane 1 = education
- (0, "Jan – Apr 2026", "NixOut", "Software Engineer Intern · London, remote", "Built a CRM from zero to AWS; tuned SQL, CDN and assets to cut page load 40–60%.", ["aws", "0 → 1", "rest apis"]),
+ (0, "Aug 2026 – now", "BioFly (formerly Kreated.store)", "CTO & Co-founder · Pune", "Multi-tenant commerce platform live on AWS: RLS, idempotent payments, audit log.", ["cto", "nestjs", "aws"]),
+ (0, "Aug 2026 – now", "NO TRACE (NixOut)", "Tech Lead · London, remote", "Built the UK store end to end; live Stripe payments; mobile pages 41–60% lighter.", ["stripe", "react 19", "seo"]),
+ (0, "Jun – Jul 2026", "Kreated.store", "Founding Engineer Intern · Pune", "Shipped features weekly against PRDs with an AI-assisted, review-first workflow.", ["next.js", "node", "playwright"]),
+ (0, "Jan – Apr 2026", "NixOut", "Software Engineer Intern · London, remote", "Company site with 10 3D models on S3 + CloudFront; first byte 4.7× faster at the edge.", ["aws", "3d", "cdn"]),
  (1, "2024 – 2027", "PICT, Pune", "B.E. Electronics & Telecommunication · CGPA 8.57", "Peer-reviewed paper on deep-learning malicious URL detection.", ["research", "dsa 900+"]),
- (0, "Dec 2023 – Apr 2024", "iGAP Technologies", "Full-Stack Engineer & Team Lead · Kolhapur", "Led 110+ REST endpoints and RBAC; cut API latency 50–70% on production SQL.", ["team lead", "angular", ".net"]),
- (0, "Jun 2023 – Sep 2024", "Government Polytechnic Kolhapur", "Project Developer · solo", "Exam, results and feedback system serving 3,000+ users on results day.", ["php", "mysql", "gemini"]),
+ (0, "Dec 2023 – Apr 2024", "iGAP Technologies", "Full-Stack Engineer & Team Lead · Kolhapur", "Led a 4-person team; 110+ REST endpoints with RBAC on .NET + Angular.", ["team lead", "angular", ".net"]),
+ (0, "Jun 2023 – Sep 2024", "Government Polytechnic Kolhapur", "Project Developer · solo", "Exam billing + Gemini feedback for 3,000+ students; still in use.", ["php", "mysql", "gemini"]),
  (1, "2021 – 2024", "Diploma in Information Technology", "Government Polytechnic Kolhapur · 95.5%", "Where it started.", []),
 ]
 RH = 126; top = 74; H = top + RH*len(ents) + 10
@@ -200,27 +203,27 @@ d += box(X+48, 110, 60, "app") + box(X+160, 110, 70, "redis") + box(X+282, 110, 
 for i, (ox, lab) in enumerate([(X+62, "local"), (X+168, "groq"), (X+276, "gpt-4o")]):
     d = wire(f"M{X+168} 222 L{X+168} 236 L{ox} 236 L{ox} 252", [YEL, ORANGE, RUST][i], 2.2+.4*i) + d
     d += box(ox, 268, 82, lab)
-project("p-routemem.svg", "~/projects/routemem", "research · deployed on aws", ORANGE, "RouteMem",
-        ["An OpenAI-compatible gateway that sends each prompt", "to the cheapest model that can answer it."],
-        [("80%", "cheaper than all-GPT-4o"), ("94.2%", "routing accuracy"), ("2-tier", "exact + semantic cache")],
+project("p-routemem.svg", "~/projects/routemem", "research · showcase public", ORANGE, "RouteMem",
+        ["An OpenAI-compatible gateway that answers locally", "when two models agree, else escalates to cloud."],
+        [("84%", "answered on local GPU"), ("89.6%", "vs 90.1% cloud accuracy"), ("2.6×", "vLLM vs Ollama")],
         [("python", "Python"), ("fastapi", "FastAPI"), ("redis", "Redis"), ("vector", "Qdrant"), ("ollama", "Ollama")], d)
 d = ""
 for i, ty in enumerate([96, 146, 196]): d += wire(f"M{X+92} {ty} L{X+118} {ty} L{X+118} 146 L{X+138} 146", PEACH, 2+.4*i)
 d += wire(f"M{X+212} 146 L{X+240} 146", YEL) + wire(f"M{X+175} 164 L{X+175} 222") + wire(f"M{X+218} 240 L{X+240} 240")
 for ty, l in zip([96, 146, 196], ["artist a", "artist b", "artist c"]): d += box(X+54, ty, 76, l, h=30)
 d += box(X+175, 146, 74, "nestjs", True) + box(X+282, 146, 84, "postgres") + box(X+175, 240, 84, "outbox") + box(X+282, 240, 84, "bullmq")
-project("p-nailstore.svg", "~/projects/nailstore", "built · payments in progress", YEL, "NailStore",
+project("p-nailstore.svg", "~/projects/biofly", "live on aws · pre-launch", YEL, "BioFly",
         ["Multi-tenant storefronts where nail artists sell", "press-on sets and take custom orders."],
-        [("RLS", "tenant isolation"), ("outbox", "idempotent async work"), ("15", "architecture decisions")],
+        [("RLS", "tenant isolation"), ("idempotent", "payment webhooks"), ("$40/mo", "lean AWS launch")],
         [("nextdotjs", "Next.js"), ("nestjs", "NestJS"), ("postgresql", "Postgres"), ("queue", "BullMQ"), ("turborepo", "Turborepo")], d)
-d = wire(f"M{X+92} 150 L{X+132} 150", PEACH) 
+d = wire(f"M{X+92} 150 L{X+132} 150", PEACH)
 for i, py in enumerate([100, 150, 200]): d += wire(f"M{X+206} 150 L{X+232} 150 L{X+232} {py} L{X+256} {py}", YEL, 2+.4*i)
-d += box(X+56, 150, 72, "outbox") + box(X+170, 150, 72, "go", True)
-for py in [100, 150, 200]: d += box(X+292, py, 66, "pod", h=30)
-project("p-worker.svg", "~/projects/events-worker", "in progress", ORANGE, "Events worker",
-        ["A Go service that drains NailStore's outbox,", "deployed on Kubernetes with Helm."],
-        [("Go", "idempotent handlers"), ("Helm", "kubernetes deploy"), ("OTel", "traces + metrics")],
-        [("go", "Go"), ("kubernetes", "Kubernetes"), ("helm", "Helm"), ("opentelemetry", "OpenTelemetry")], d)
+d += box(X+56, 150, 72, "shop") + box(X+170, 150, 72, "ssr", True)
+for py, l in zip([100, 150, 200], ["stripe", "postgres", "webhook"]): d += box(X+292, py, 78, l, h=30)
+project("p-worker.svg", "~/projects/notrace", "live · stripe payments", ORANGE, "NO TRACE",
+        ["UK e-commerce store for compostable essentials,", "built end to end: frontend, backend, payments, CI."],
+        [("23/23", "pages with canonicals"), ("41–60%", "lighter mobile pages"), ("£250", "manual-capture hold")],
+        [("react", "React 19"), ("postgresql", "Postgres"), ("amazonwebservices", "Amplify"), ("github", "CI")], d)
 
 # ---------- 7. contact dock ----------
 def key(fn, ic, lab, primary=False):
