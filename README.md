@@ -25,8 +25,21 @@
 <img src="assets/contributions.svg" width="100%" alt="GitHub contributions in the last year, refreshed daily"/>
 
 <br/><br/>
+<br/><br/>
 
-<img src="assets/h-projects.svg" width="100%" alt="4. Projects"/>
+<img src="assets/h-leetcode.svg" width="100%" alt="4. LeetCode"/>
+
+<a href="https://leetcode.com/u/fool-of-zero/">
+  <img src="assets/leetcode-stats.svg" width="100%" alt="LeetCode statistics"/>
+</a>
+
+<a href="https://leetcode.com/u/fool-of-zero/">
+  <img src="assets/leetcode-heatmap.svg" width="100%" alt="LeetCode submission heatmap"/>
+</a>
+
+<br/><br/>
+
+<img src="assets/h-projects.svg" width="100%" alt="5. Projects"/>
 
 <a href="https://shreeshailchavan.github.io/routemem/"><img src="assets/p-routemem.svg" width="100%" alt="RouteMem: OpenAI-compatible LLM gateway. Agreement cascade answers 84% of checkable questions on a local GPU at 89.6% accuracy vs 90.1% for the cloud model; vLLM 2.6x Ollama throughput."/></a>
 
@@ -36,7 +49,7 @@
 
 <br/><br/>
 
-<img src="assets/h-contact.svg" width="100%" alt="5. Contact"/>
+<img src="assets/h-contact.svg" width="100%" alt="6. Contact"/>
 
 <div align="center">
 <br/>
