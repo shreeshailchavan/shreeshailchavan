@@ -1,1 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="180" viewBox="0 0 900 180"><rect width="100%" height="100%" rx="8" fill="#0d1117"/><rect x="1" y="1" width="898" height="178" rx="8" fill="none" stroke="#30363d"/><text x="24" y="30" font-family="monospace" font-size="12" fill="#39d353" font-weight="700">LEETCODE / PROFILE DATA</text><text x="876" y="30" text-anchor="end" font-family="monospace" font-size="12" fill="#8b949e">fool-of-zero</text><line x1="24" y1="43" x2="876" y2="43" stroke="#30363d"/><text x="450" y="104" text-anchor="middle" font-family="monospace" font-size="14" fill="#c9d1d9">Stats will populate when GitHub Actions runs</text><text x="450" y="132" text-anchor="middle" font-family="monospace" font-size="12" fill="#8b949e">Open Actions → Update LeetCode profile SVGs → Run workflow</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="180" viewBox="0 0 900 180">
+<rect width="100%" height="100%" rx="8" fill="#0d1117"/>
+<rect x="1" y="1" width="898" height="178" rx="8" fill="none" stroke="#30363d"/>
+<text x="24" y="30" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#39d353" text-anchor="start">LEETCODE / PROFILE DATA</text>
+<text x="876" y="30" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#8b949e" text-anchor="end">fool-of-zero</text>
+<line x1="24" y1="43" x2="876" y2="43" stroke="#30363d"/>
+<rect x="24" y="58" width="205" height="96" rx="5" fill="#111820" stroke="#30363d"/>
+<text x="40" y="81" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#8b949e" text-anchor="start">SOLVED</text>
+<text x="40" y="125" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="29" font-weight="700" fill="#c9d1d9" text-anchor="start">911</text>
+<rect x="242" y="58" width="205" height="96" rx="5" fill="#111820" stroke="#30363d"/>
+<text x="258" y="81" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#8b949e" text-anchor="start">EASY</text>
+<text x="258" y="125" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="29" font-weight="700" fill="#00b8a3" text-anchor="start">324</text>
+<rect x="460" y="58" width="205" height="96" rx="5" fill="#111820" stroke="#30363d"/>
+<text x="476" y="81" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#8b949e" text-anchor="start">MEDIUM</text>
+<text x="476" y="125" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="29" font-weight="700" fill="#ffc01e" text-anchor="start">510</text>
+<rect x="678" y="58" width="205" height="96" rx="5" fill="#111820" stroke="#30363d"/>
+<text x="694" y="81" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#8b949e" text-anchor="start">HARD</text>
+<text x="694" y="125" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="29" font-weight="700" fill="#ff375f" text-anchor="start">77</text>
+<text x="24" y="169" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="400" fill="#8b949e" text-anchor="start">GLOBAL RANK  #48,571</text>
+<text x="876" y="169" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="400" fill="#8b949e" text-anchor="end">SOURCE: LEETCODE GRAPHQL  ·  AUTO-UPDATED</text>
+</svg>
