@@ -1,0 +1,39 @@
+name: Update LeetCode profile SVGs
+
+on:
+  schedule:
+    - cron: '23 4 * * *' # daily at 04:23 UTC
+  workflow_dispatch:
+  push:
+    paths:
+      - 'scripts/generate_leetcode.py'
+      - '.github/workflows/update-leetcode.yml'
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout profile repo
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Generate LeetCode SVG assets
+        env:
+          LEETCODE_USERNAME: fool-of-zero
+        run: python scripts/generate_leetcode.py
+      - name: Commit updated assets
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add assets/leetcode-stats.svg assets/leetcode-heatmap.svg
+          if git diff --cached --quiet; then
+            echo 'No stats changes.'
+          else
+            git commit -m 'chore: refresh LeetCode profile stats'
+            git push
+          fi
